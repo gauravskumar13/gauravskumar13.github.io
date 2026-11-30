@@ -306,12 +306,12 @@ html[data-theme="graphite"] .thbtn .sun{display:block}
 html[data-theme="graphite"] .thbtn .moon{display:none}
 .subtitle{font:500 clamp(15px,1.9vw,18px) var(--fm);color:var(--accent);margin-bottom:20px}
 .hero-note{margin-top:22px;font-size:13.5px;color:var(--dim)}
-.strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
 .strip div{padding:20px 18px;border-left:1px solid var(--line)}
 .strip div:first-child{border-left:0;padding-left:0}
 .strip b{display:block;font:700 clamp(26px,3.2vw,34px)/1.1 var(--fh);color:var(--text)}
 .strip span{display:block;color:var(--muted);font-size:14px;margin-top:6px}
-@media(max-width:860px){.strip{grid-template-columns:1fr 1fr}.strip div:nth-child(3){border-left:0;padding-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:860px){.strip{grid-template-columns:1fr 1fr}.strip div:nth-child(odd){border-left:0;padding-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}.strip div:last-child{grid-column:1/-1}}
 .cs-link{display:inline-block;margin-left:4px;color:var(--accent);font-weight:600;font-size:13.5px;white-space:nowrap;border-bottom:1px dotted var(--accent)}
 .look{list-style:none;display:grid;gap:12px}
 .look li{display:grid;grid-template-columns:110px 1fr;gap:12px;font-size:15px;border-bottom:1px dashed var(--line);padding-bottom:10px}
@@ -372,7 +372,7 @@ html[data-theme="graphite"] .thbtn .moon{display:none}
       <h3>At a glance</h3>
       <ul class="facts">
         <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div>M.Sc. Data Science, 3rd semester<small>TU Dortmund · studying until at least March 2028</small></div></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></span><div>3 years at Tata Digital (Tata Neu)<small>Backend · Kotlin, Java, Kafka</small></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></span><div>3 years at Tata Digital (Tata Neu)<small>Backend · Kotlin, Java, Kafka, Redis</small></div></li>
         <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><div>20 hours a week, can start now<small>Full-time in semester breaks</small></div></li>
         <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div>Lives in Dortmund<small>On-site or hybrid in NRW, or remote</small></div></li>
         <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></span><div>Residence permit, no sponsorship needed<small>English C1 (IELTS 8.0) · German A1, A2 in progress</small></div></li>
@@ -389,6 +389,7 @@ html[data-theme="graphite"] .thbtn .moon{display:none}
       <div><b>15 → 1–2</b><span>identity mismatches a week after my reconciliation work</span></div>
       <div><b>Zero</b><span>downtime or data loss when we moved event sync to Kafka</span></div>
       <div><b>5–6 teams</b><span>guided onto the notification approach I designed</span></div>
+      <div><b>3 months</b><span>of lowest fares in the flight calendar, which showed none before the Redis cache I co-built</span></div>
     </div>
   </div>
 </section>
@@ -398,7 +399,7 @@ html[data-theme="graphite"] .thbtn .moon{display:none}
     <h2 class="sec-title">About</h2>
     <div class="about-grid">
       <div class="panel">
-        <p>At Tata Digital I was a backend engineer in the flights and hotels team of the Tata Neu app. Together with one teammate I designed and built the Pax Service, which gives the travel systems scoped access to verified passenger data without ever exposing the customer master record behind it. I also moved our event sync from Azure EventHub to Kafka without downtime, and wrote the reconciliation logic that brought identity mismatches down from about 15 a week to one or two.</p>
+        <p>At Tata Digital I was a backend engineer in the flights and hotels team of the Tata Neu app. Together with one teammate I designed and built the Pax Service, which gives the travel systems scoped access to verified passenger data without ever exposing the customer master record behind it. I also moved our event sync from Azure EventHub to Kafka without downtime, wrote the reconciliation logic that brought identity mismatches down from about 15 a week to one or two, and co-built the Redis cache that fills the flight fare calendar with the lowest fare for each of the next three months.</p>
         <p>For my last six months I joined a newly formed product catalogue team under the VP of Technology. I worked on Java (Spring Boot) services there and also took over the team's cloud setup and CI/CD.</p>
         <p>A lot of my day-to-day work was about keeping customer data correct and in sync, and I wanted to understand the statistics and machine learning behind data work properly. That's why I came to Dortmund for my Master's. Since then I've worked on simulation-based inference for gravitational lenses and built a small fraud detection pipeline on Kafka.</p>
       </div>
@@ -458,7 +459,7 @@ html[data-theme="graphite"] .thbtn .moon{display:none}
         <h3>M.Sc. Data Science</h3>
         <div class="inst">TU Dortmund University, Dortmund</div>
         <div class="mods">
-          <span class="tag">Simulation-Based Inference</span><span class="tag">Data Science in Practice</span><span class="tag">Linear Models</span><span class="tag">Statistical Inference</span>
+          <span class="tag">Simulation-Based Inference</span><span class="tag">Data Science in Practice</span><span class="tag">Linear Models</span><span class="tag">Statistical Inference</span><span class="tag">Industrial Data Science (this semester)</span>
         </div>
       </div>
       <div class="ecard">
@@ -2886,6 +2887,31 @@ pax(){const D=7.5,xs=[53,150,247];let s='';
   });
   return svg('0 0 300 172',s,'Pax Service sits on top of the isolated Golden Record and returns only scoped passenger data to the travel systems',4.3)},
 
+/* Redis-cached fare calendar */
+fare(){const D=10;let s=`<rect class="box" x="6" y="18" width="70" height="34" rx="6"/>${T(41,32,'airline','ts',null,9.5)}${T(41,44,'fare APIs','ts',null,9.5)}
+  ${cyl(120,22,26,30)}${T(120,44,'Redis','ta')}
+  <path class="wire" d="M76,35 H94"/><path class="wire" d="M146,37 H166"/><path class="wire" d="M186,103 H41 V52"/><path class="wire" d="M120,58 V103"/><path class="wire" d="M231,78 V92"/>
+  ${T(232,12,'fare calendar','ts',null,9.5)}
+  <rect class="box" x="186" y="92" width="90" height="22" rx="6"/>${T(231,106,'booking page','ts',null,9.5)}`;
+  for(let i=0;i<15;i++){const x=170+(i%5)*25,y=20+Math.floor(i/5)*20,a=.16+i*.013;
+    s+=`<rect class="f2" x="${x}" y="${y}" width="22" height="16" rx="3"/><g opacity="0"><rect class="boxa" x="${x}" y="${y}" width="22" height="16" rx="3"/><rect class="fa" x="${x+5}" y="${y+7}" width="12" height="2.5" rx="1"/>${O([[a,0],[a+.01,1],[.97,1],[.99,0]],D)}</g>`}
+  /* phase 1: scheduled fetch fills the cache, the cache fills the calendar */
+  for(let k=0;k<3;k++){const a=.02+k*.035;s+=`<g opacity="0"><circle r="3.5" class="fd"/>${A([[a,76,35,0],[a+.01,76,35,1],[a+.05,94,37,1],[a+.06,94,37,0]],D)}</g>`}
+  s+=`<ellipse cx="120" cy="22" rx="26" ry="5.5" fill="none" stroke="var(--accent)" stroke-width="2" opacity="0">${O([[.1,0],[.12,1],[.16,0],[.87,0],[.89,1],[.93,0]],D)}</ellipse>`;
+  for(let k=0;k<3;k++){const a=.13+k*.04;s+=`<g opacity="0"><circle r="3.5" class="fa"/>${A([[a,146,37,0],[a+.01,146,37,1],[a+.04,166,37,1],[a+.05,166,37,0]],D)}</g>`}
+  /* phase 2: a traveller picks a date, the live fare check differs, cache and calendar are corrected */
+  s+=`<rect x="219" y="39" width="24" height="18" rx="3" fill="none" stroke="var(--accent)" stroke-width="2" opacity="0">${O([[.42,0],[.44,1],[.95,1],[.97,0]],D)}</rect>
+  <g opacity="0"><circle r="3.5" class="fa"/>${A([[.46,231,58,0],[.47,231,58,1],[.52,231,92,1],[.53,231,92,0]],D)}</g>
+  <g opacity="0"><circle r="3.5" class="fd"/>${A([[.53,186,103,0],[.54,186,103,1],[.6,41,103,1],[.64,41,54,1],[.65,41,54,0]],D)}</g>
+  <g opacity="0"><circle r="3.5" class="fb"/>${A([[.65,41,54,0],[.66,41,54,1],[.69,41,103,1],[.75,186,103,1],[.76,186,103,0]],D)}</g>
+  <rect x="186" y="92" width="90" height="22" rx="6" fill="none" stroke="var(--bad)" stroke-width="1.6" opacity="0">${O([[.75,0],[.76,1],[.8,1],[.82,0]],D)}</rect>
+  <g opacity="0"><circle r="3.5" class="fa"/>${A([[.8,186,103,0],[.81,186,103,1],[.85,120,103,1],[.88,120,58,1],[.89,120,58,0]],D)}</g>
+  <g opacity="0"><circle r="3.5" class="fa"/>${A([[.89,146,37,0],[.9,146,37,1],[.93,219,47,1],[.94,219,47,0]],D)}</g>
+  <g opacity="0"><path d="M225,49 l3,3 l6,-7" stroke="var(--ok)" stroke-width="2" fill="none"/>${O([[.93,0],[.94,1],[.97,1],[.99,0]],D)}</g>
+  <g opacity="1">${T(150,134,'pre-filled twice a day from the airline fare APIs','',null,9.5)}${O([[0,1],[.4,1],[.42,0],[.98,0],[1,1]],D)}</g>
+  <g opacity="0">${T(150,134,'live fare differs → cache and calendar updated','ta',null,9.5)}${O([[.42,0],[.44,1],[.96,1],[.98,0]],D)}</g>`;
+  return svg('0 0 300 142',s,'Fares fetched twice a day fill a Redis cache behind the flight fare calendar; when the live fare check on the booking page differs, the cache and the calendar are updated',9.4)},
+
 /* EventHub -> Kafka migration */
 kafka(){const D=9;let s=`${cyl(42,54,30,34)}${T(42,112,'Travel DBs','ts')}${cyl(255,54,30,34)}${T(255,112,'Golden Record','ts')}
   <rect class="box" x="84" y="56" width="132" height="30" rx="15"/>
@@ -3107,6 +3133,11 @@ const EXP_FULL=[{
     "Designed, versioned and maintained the Pax Service <b>REST APIs</b>, keeping them backward compatible so other teams could migrate without disruption; documented them in Swagger and Confluence.",
     "Extended the legacy notification platform to handle <b>variable content</b> (any number of travellers or flight segments in one message). It was adopted <b>organisation-wide</b>, and I guided <b>5–6 teams</b> through implementation.",
     "Built and maintained <b>30+ templates</b> across email, SMS, WhatsApp and push, including SMS payloads that fit within character limits."]},
+   {t:"Fare calendar & caching", dg:["fare"], dcap:"Fares from the airlines' fare APIs are fetched twice a day into a Redis cache, which fills the calendar with the lowest fare for each date. When a traveller picks a date, the booking page checks the live fare; if it differs, the cache and the calendar are updated. Hotels use a simpler version: the lowest room price per property.", items:[
+    "Co-built from scratch, in a team of two, the <b>Redis</b> cache behind the <b>flight fare calendar</b> of the Tata Neu app (Kotlin): the cheapest fare for every date, pre-filled from the airlines' fare APIs on a fixed schedule, twice a day.",
+    "Kept the calendar close to real prices: when a traveller picked a date and the booking page ran the live fare check, a different price was written back to the cache and the calendar.",
+    "Took the calendar from showing <b>no prices</b> to showing the <b>lowest fare for each date over the next 3 months</b>, without overloading the airlines' fare APIs.",
+    "Added a simpler version for <b>hotels</b>: the lowest room price per property for each date."]},
    {t:"Product catalogue team · 2025", dg:["ucp"], dcap:"Product catalogues from Tata brands flow into one catalogue service. Below: owning the pipeline in the team cut the time to deploy a new service from 7–10 days to 1–2.", items:[
     "Joined a newly formed team from day one, reporting directly to the VP of Technology, building one product catalogue across Tata brands (BigBasket, Croma, Titan, Tanishq).",
     "Contributed to the catalogue services in <b>Java (Spring Boot)</b>.",
@@ -3118,7 +3149,7 @@ const EXP_FULL=[{
     "Wrote design docs, architecture diagrams, integration guides, runbooks and release notes.",
     "Onboarded <b>2 new engineers</b>, reviewed code, and presented milestones to product, business and design teams in Agile/Scrum."]}
   ],
-  stack:["Kotlin","Ktor","Java","Spring Boot","Apache Kafka","REST APIs","PostgreSQL","JUnit","Power BI","Azure","Terraform"]
+  stack:["Kotlin","Ktor","Java","Spring Boot","Apache Kafka","Redis","REST APIs","PostgreSQL","MongoDB","JUnit","Power BI","Azure","Terraform"]
 }];
 const EXP_INTERN=[
  {id:"quinbay",role:"Software Engineer Intern",org:"Quinbay Technologies",place:"Bangalore, India",when:"Sept 2021 – May 2022",
@@ -3128,7 +3159,7 @@ const EXP_INTERN=[
    "Built features for <b>instant delivery prioritisation</b> and <b>multi-order consolidation</b> to improve logistics throughput.",
    "Wrote unit and integration tests, debugged issues across service boundaries, and kept API specifications up to date.",
    "Built e-commerce and Q&amp;A-style web applications from scratch during training."]}],
-  stack:["Java","Spring Boot","Microservices","REST APIs","JUnit"]},
+  stack:["Java","Spring Boot","Microservices","REST APIs","MongoDB","JUnit"]},
  {id:"hr-fc",role:"Functional Consultant Intern",org:"HighRadius",place:"Hyderabad, India",when:"June 2021 – Aug 2021",
   sum:"Configured Cash Application automation from messy, unstructured financial data.",
   tabs:[{t:"Highlights",dg:["hrfc"],dcap:"Remittance data arrives as images, emails and Excel files; it is cleaned and validated, malformed records are dropped, and payments are matched to invoices.",items:[
@@ -3180,11 +3211,11 @@ const PROJECTS=[
 /* skill -> [level 1-3, [ids]] */
 const SKILLS={
  "Languages":{"Kotlin":[1,["tata"]],"Java":[1,["tata","quinbay"]],"Python":[2,["fraud","lens","medtour","hr-ml"]],"SQL":[1,["tata","fraud","hr-fc"]],"C/C++":[3,["kyrion"]],"HTML/CSS":[1,["tata#2"]]},
- "Backend":{"Ktor":[1,["tata"]],"Spring Boot":[1,["tata","quinbay"]],"REST API design & versioning":[1,["tata#2","quinbay","hr-ml"]],"Microservices":[1,["tata","quinbay"]]},
- "Data engineering":{"Apache Kafka":[1,["tata#1","fraud"]],"Azure EventHub":[1,["tata#1"]],"Data reconciliation":[1,["tata#1"]],"Data quality & validation":[1,["tata#1","hr-fc","medtour"]],"PostgreSQL":[1,["tata#3","fraud"]]},
+ "Backend":{"Ktor":[1,["tata"]],"Spring Boot":[1,["tata","quinbay"]],"REST API design & versioning":[1,["tata#2","quinbay","hr-ml"]],"Microservices":[1,["tata","quinbay"]],"Redis (caching)":[1,["tata#3"]]},
+ "Data engineering":{"Apache Kafka":[1,["tata#1","fraud"]],"Azure EventHub":[1,["tata#1"]],"Data reconciliation":[1,["tata#1"]],"Data quality & validation":[1,["tata#1","hr-fc","medtour"]],"PostgreSQL":[1,["tata#4","fraud"]],"MongoDB":[1,["tata","quinbay"]]},
  "Data science & ML":{"Scikit-Learn":[2,["fraud","hr-ml"]],"Pandas / NumPy":[2,["medtour","lens","fraud"]],"Simulation-based inference":[2,["lens"]],"Normalizing flows":[2,["lens"]],"Anomaly detection":[2,["fraud"]],"Regression models":[2,["hr-ml"]],"Power BI":[3,["tata"]]},
- "Cloud & DevOps":{"Azure":[1,["tata#3"]],"Terraform":[1,["tata#3"]],"CI/CD pipelines":[1,["tata#3"]],"Docker":[2,["fraud","tata#3"]],"Git":[1,["tata#3"]]},
- "Testing & teamwork":{"Unit, integration & API tests":[1,["tata#4","quinbay"]],"Root-cause analysis":[1,["tata#4"]],"Technical writing":[1,["tata","lens"]],"Agile / Scrum":[1,["tata","quinbay"]]}
+ "Cloud & DevOps":{"Azure":[1,["tata#4"]],"Terraform":[1,["tata#4"]],"CI/CD pipelines":[1,["tata#4"]],"Docker":[2,["fraud","tata#4"]],"Git":[1,["tata#4"]]},
+ "Testing & teamwork":{"Unit, integration & API tests":[1,["tata#5","quinbay"]],"Root-cause analysis":[1,["tata#5"]],"Technical writing":[1,["tata","lens"]],"Agile / Scrum":[1,["tata","quinbay"]]}
 };
 
 /* ============ RENDER ============ */
