@@ -388,7 +388,7 @@ html[data-theme="graphite"] .thbtn .moon{display:none}
       <div><b>140M+</b><span>members in the customer data behind the Pax Service I co-built</span></div>
       <div><b>15 → 1–2</b><span>identity mismatches a week after my reconciliation work</span></div>
       <div><b>Zero</b><span>downtime or data loss when we moved event sync to Kafka</span></div>
-      <div><b>5–6 teams</b><span>guided onto the notification approach I designed</span></div>
+      <div><b>6 teams</b><span>guided onto the notification approach I designed</span></div>
       <div><b>3 months</b><span>of lowest fares in the flight calendar, which showed none before the Redis cache I co-built</span></div>
     </div>
   </div>
@@ -3131,7 +3131,7 @@ const EXP_FULL=[{
     "Checked data consistency during the migration with reconciliation runs between source and target."]},
    {t:"APIs & notifications", dg:["tmpl"], dcap:"The notification platform only had fixed slots. The same single email now grows to fit any number of travellers and flight segments.", items:[
     "Designed, versioned and maintained the Pax Service <b>REST APIs</b>, keeping them backward compatible so other teams could migrate without disruption; documented them in Swagger and Confluence.",
-    "Extended the legacy notification platform to handle <b>variable content</b> (any number of travellers or flight segments in one message). It was adopted <b>organisation-wide</b>, and I guided <b>5–6 teams</b> through implementation.",
+    "Extended the legacy notification platform to handle <b>variable content</b> (any number of travellers or flight segments in one message). It was adopted <b>organisation-wide</b>, and I guided <b>6 teams</b> through implementation.",
     "Built and maintained <b>30+ templates</b> across email, SMS, WhatsApp and push, including SMS payloads that fit within character limits."]},
    {t:"Fare calendar & caching", dg:["fare"], dcap:"Fares from the airlines' fare APIs are fetched twice a day into a Redis cache, which fills the calendar with the lowest fare for each date. When a traveller picks a date, the booking page checks the live fare; if it differs, the cache and the calendar are updated. Hotels use a simpler version: the lowest room price per property.", items:[
     "Co-built from scratch, in a team of two, the <b>Redis</b> cache behind the <b>flight fare calendar</b> of the Tata Neu app (Kotlin): the cheapest fare for every date, pre-filled from the airlines' fare APIs on a fixed schedule, twice a day.",
